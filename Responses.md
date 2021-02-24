@@ -31,3 +31,14 @@ A. Tensors are a type of data structure used in linear algebra, and like vectors
 Q. What did you notice about the computations that you ran in the TensorFlow programs (i.e., interactive models) in the tutorial?
 A. The element-wise addition of two tensors with the same dimensions results in a new tensor with the exact measurements. Each scalar value is the element-wise addition of the parent tensors' scalars.
 
+[16/02/2021 Day 9](https://github.com/macdonaldchirara/SureStart_VAILTraining/wiki/Responses/_edit)
+
+Q. How do you think Machine Learning or AI concepts were utilized in the design of this game?
+
+A. In the design of the game the common concepts of ML were utilized as there is the teaching of computers on how to make decisions by learning from data provided by the user. The game also showed that if insufficient data is provided, a situation such as machine bias will arise.
+
+Q. Can you give a real-world example of a biased machine learning model, and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model
+
+A. Amazon is one of the largest tech giants in the world, and also uses machine learning and artificial intelligence in their hiring process. In 2015, Amazon realized that their algorithm used for hiring employees was found to be biased against women. The reason for that was because the algorithm was based on the number of resumes submitted over the past ten years, and since most of the applicants were men, it was trained to favor men over women.
+
+I would make this model fair by ensuring that all the datasets resemble real-world scenarios in terms of statistics.
