@@ -35,11 +35,11 @@ A. The element-wise addition of two tensors with the same dimensions results in 
 
 Q. How do you think Machine Learning or AI concepts were utilized in the design of this game?
 
-A. In the game design, the common concepts of ML were utilized as there is the teaching of computers on how to make decisions by learning from data provided by the user. The game also showed that a situation such as a machine bias will arise if insufficient data is provided.
+A. In the game design, the common concepts of ML were utilized as there is the teaching of computers on how to make decisions by learning from data provided by the user. The game also showed that a situation such as a machine bias would arise if insufficient data is provided.
 
 Q. Can you give a real-world example of a biased machine learning model and share your ideas on how you make this model more fair, inclusive, and equitable? Please reflect on why you selected this specific biased model
 
-A. Amazon is one of the world's largest tech giants and uses machine learning and artificial intelligence in their hiring process. In 2015, Amazon realized that their algorithm for hiring employees was biased against women. The reason for that was because the algorithm was based on the number of resumes submitted over the past ten years, and since most of the applicants were men, it was trained to favor men over women.
+A. Amazon is one of the world's largest tech giants and uses machine learning and artificial intelligence in their hiring process. In 2015, Amazon realized that its algorithm for hiring employees was biased against women. The reason for that was because the algorithm was based on the number of resumes submitted over the past ten years, and since most of the applicants were men, it was trained to favor men over women.
 
 I would make this model fair by ensuring that all the datasets resemble real-world scenarios in terms of statistics.
 
@@ -48,9 +48,9 @@ I would make this model fair by ensuring that all the datasets resemble real-wor
 
 Q. Succinctly list the differences between a Convolutional Neural Network and a Fully Connected Neural Network. Discuss layers and their role and applications of each of the two types of architectures.
 
-A fully connected neural network consists of a series of fully connected layers that connect every neuron in one layer to every neuron in the other layer. The major advantage of fully connected networks is that they are “structure agnostic,” i.e., no special assumptions need to be made about the input. While structure agnostic makes fully connected networks very broadly applicable, such networks tend to have weaker performance than special-purpose networks tuned to the structure of a problem space.
+A fully connected neural network consists of a series of fully connected layers that connect every neuron in one layer to every neuron in the other layer. The major advantage of fully connected networks is that they are “structure agnostic,” i.e., no special assumptions need to be made about the input. While structure agnostic makes fully connected networks very broadly applicable, such networks tend to have weaker performance than special-purpose networks tuned to a problem space structure.
 
-A Convolutional Neural Network (CNN) is a type of neural network specializing in image recognition and computer vision tasks. A convolutional neural network leverages the fact that an image is composed of smaller details, or features, and creates a mechanism for analyzing each feature in isolation, which informs a decision about the image as a whole.
+A Convolutional Neural Network (CNN) is a type of neural network specializing in image recognition and computer vision tasks. A convolutional neural network leverages the fact that an image is composed of smaller details or features and creates a mechanism for analyzing each feature in isolation, which informs a decision about the image as a whole.
 
 CNN Architecture: Types of Layers
 
@@ -60,23 +60,23 @@ Convolutional Neural Networks have several types of layers:
 
 2)Pooling layer (downsampling)━reduces the amount of information in each feature obtained in the convolutional layer while maintaining the most important information (there are usually several rounds of convolution and pooling).
 
-3) Fully connected input layer (flatten) ━ takes the output of the previous layers, “flattens” them and turns them into a single vector that can be an input for the next stage.
+3) Fully connected input layer (flatten) ━ takes the output of the previous layers, “flattens” them, and turns them into a single vector that can be an input for the next stage.
 
-4) The first fully connected layer━takes the inputs from the feature analysis and applies weights to predict the correct label.
+4) The first fully connected layer━takes the feature analysis inputs and applies weights to predict the correct label.
 
 5) Fully connected output layer━gives the final probabilities for each label.
 
-Fully connected layers in a CNN are not to be confused with fully connected neural networks – the classic neural network architecture, in which all neurons connect to all neurons in the next layer. Convolutional neural networks enable deep learning for computer vision.
+Fully connected layers in a CNN are not confused with fully connected neural networks – the classic neural network architecture, in which all neurons connect to all neurons in the next layer. Convolutional neural networks enable deep learning for computer vision.
 
 ## *23/02/2021 Day 16
 
 Q. Write a reflection piece on the advantages of the Rectified Linear activation function, along with one use case.
 
-A. The Rectified Linear Unit or ReLU outputs the value of 0 if it receives any negative input, but for any positive value z, it returns that value back like a linear function. So it can be written as f(z)=max(0,z).
+A. The Rectified Linear Unit or ReLU outputs the value of 0 if it receives any negative input. Still, for any positive value z, it returns that value like a linear function. So it can be written as f(z)=max(0,z).
 
-The rectified linear activation function or ReLU  is a piecewise linear function that will output the input directly if it is positive, otherwise, it will output zero. It has become the default activation function for many types of neural networks because a model that uses it is easier to train and often achieves better performance, also it Avoids and rectifiesvanishing gradient problems.
+The rectified linear activation function or ReLU is a piecewise linear function that will output the input directly if it is positive; otherwise, it will output zero. It has become the default activation function for many types of neural networks because a model that uses it is easier to train and often achieves better performance. Also, it Avoids and rectifies vanishing gradient problems.
 
 ReLU has its own set of limitations and disadvantages despite being a better activation function than its other non-linear alternatives:
 
-1) The function suffers from the dying ReLU problem — For activations correspondent to values of z< 0, the gradient will be 0 because of which the weights will not get adjusted during the gradient descent in backpropagation. That means, such neurons will stop responding to variations in error/input, so the output network becomes passive due to added sparsity.
-2)It is best used in between the input and output layers, more specifically within hidden
+1) The function suffers from the dying ReLU problem — For activations correspondent to values of z< 0, the gradient will be 0. The weights will not get adjusted during the gradient descent in backpropagation. That means such neurons will stop responding to variations in error/input, so the output network becomes passive due to added sparsity.
+2) It is best used in between the input and output layers, more specifically within hidden
