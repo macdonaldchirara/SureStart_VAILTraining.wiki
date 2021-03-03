@@ -67,3 +67,16 @@ Convolutional Neural Networks have several types of layers:
 5) Fully connected output layer━gives the final probabilities for each label.
 
 Fully connected layers in a CNN are not to be confused with fully connected neural networks – the classic neural network architecture, in which all neurons connect to all neurons in the next layer. Convolutional neural networks enable deep learning for computer vision.
+
+## *23/02/2021 Day 16
+
+Q. Write a reflection piece on the advantages of the Rectified Linear activation function, along with one use case.
+
+A. The Rectified Linear Unit or ReLU outputs the value of 0 if it receives any negative input, but for any positive value z, it returns that value back like a linear function. So it can be written as f(z)=max(0,z).
+
+The rectified linear activation function or ReLU  is a piecewise linear function that will output the input directly if it is positive, otherwise, it will output zero. It has become the default activation function for many types of neural networks because a model that uses it is easier to train and often achieves better performance, also it Avoids and rectifiesvanishing gradient problems.
+
+ReLU has its own set of limitations and disadvantages despite being a better activation function than its other non-linear alternatives:
+
+1) The function suffers from the dying ReLU problem — For activations correspondent to values of z< 0, the gradient will be 0 because of which the weights will not get adjusted during the gradient descent in backpropagation. That means, such neurons will stop responding to variations in error/input, so the output network becomes passive due to added sparsity.
+2)It is best used in between the input and output layers, more specifically within hidden
